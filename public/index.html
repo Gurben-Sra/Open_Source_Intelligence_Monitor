@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090d12" />
+    <title>Sentinel | Live Threat Monitor</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="dashboard">
+      <div id="map" role="application" aria-label="Global live threat map"></div>
+
+      <header class="control-panel" aria-label="Threat filters">
+        <div class="brand-row">
+          <div class="brand-mark" aria-hidden="true">
+            <span></span>
+          </div>
+          <div>
+            <p class="eyebrow">Global OSINT</p>
+            <h1>Sentinel</h1>
+          </div>
+          <button
+            id="feed-toggle"
+            class="panel-toggle"
+            type="button"
+            aria-controls="feed-panel"
+            aria-expanded="true"
+            title="Toggle threat feed"
+          >
+            <span class="panel-toggle-bars" aria-hidden="true"></span>
+            <span class="sr-only">Toggle threat feed</span>
+          </button>
+        </div>
+
+        <div class="status-row">
+          <span class="live-status unknown" id="feed-status">
+            <span class="live-dot"></span><span id="feed-status-text">Checking</span>
+          </span>
+          <div class="threat-count" id="threat-count" aria-live="polite">
+            <span>0 Reports</span>
+          </div>
+          <div class="severity-counts" aria-label="Threat severity totals">
+            <span class="severity-stat severity-stat-red">
+              <i></i><strong id="red-count">0</strong> Red
+            </span>
+            <span class="severity-stat severity-stat-amber">
+              <i></i><strong id="amber-count">0</strong> Amber
+            </span>
+          </div>
+        </div>
+        <div class="freshness-row unknown" id="feed-freshness" aria-live="polite">
+          Update time unavailable
+        </div>
+        <div
+          class="source-health"
+          id="source-health"
+          aria-label="Data source health"
+          aria-live="polite"
+        >
+          <span class="source-health-item unknown">USGS: Status unknown</span>
+          <span class="source-health-item unknown">GDELT: Status unknown</span>
+          <span class="source-health-item unknown">NRC: Status unknown</span>
+        </div>
+
+        <nav class="filter-list" aria-label="Threat filters">
+          <button class="filter-button active" type="button" data-filter="all">
+            All
+          </button>
+          <button class="filter-button" type="button" data-filter="red">
+            <span class="filter-dot red"></span>Red only
+          </button>
+          <button class="filter-button" type="button" data-filter="Conflict">
+            Conflicts
+          </button>
+          <button class="filter-button" type="button" data-filter="Disaster">
+            Disasters
+          </button>
+          <button class="filter-button" type="button" data-filter="Cyberattack">
+            Cyberattacks
+          </button>
+          <button class="filter-button" type="button" data-filter="AI Incident">
+            AI incidents
+          </button>
+          <button class="filter-button" type="button" data-filter="Nuclear Hazard">
+            <span class="filter-dot nuclear"></span>Nuclear hazards
+          </button>
+        </nav>
+
+        <section class="search-region-controls" aria-label="Search and region filters">
+          <label class="sr-only" for="threat-search">Search threat reports</label>
+          <input
+            id="threat-search"
+            class="threat-search"
+            type="search"
+            placeholder="Search title, source or location"
+            autocomplete="off"
+          />
+          <label class="sr-only" for="region-filter">Filter by region</label>
+          <select id="region-filter" class="region-filter">
+            <option value="global">Global</option>
+            <option value="north-america">North America</option>
+            <option value="south-america">South America</option>
+            <option value="europe">Europe</option>
+            <option value="africa">Africa</option>
+            <option value="middle-east">Middle East</option>
+            <option value="asia">Asia</option>
+            <option value="oceania">Oceania</option>
+          </select>
+          <p class="region-hint">
+            Approximate areas may overlap. Watch uses region and category/severity, not search or time.
+          </p>
+          <div class="watch-controls">
+            <button
+              id="watch-toggle"
+              class="watch-toggle"
+              type="button"
+              aria-pressed="false"
+            >
+              Watch this area
+            </button>
+            <p id="watch-status" class="watch-status" aria-live="polite">
+              Watch current region and category/severity for new reports; keep dashboard open.
+            </p>
+          </div>
+        </section>
+
+        <section class="time-controls" aria-label="Timeline controls">
+          <div class="time-controls-header">
+            <div>
+              <p class="eyebrow">Time window</p>
+              <p id="timeline-current" class="timeline-current">Showing all available</p>
+            </div>
+            <button
+              id="timeline-play"
+              class="timeline-play"
+              type="button"
+              aria-pressed="false"
+            >
+              Play
+            </button>
+          </div>
+          <div class="time-window-list" aria-label="Filter by time window">
+            <button class="time-window-button" type="button" data-time-window="3600000">1h</button>
+            <button class="time-window-button" type="button" data-time-window="21600000">6h</button>
+            <button class="time-window-button" type="button" data-time-window="86400000">24h</button>
+            <button class="time-window-button" type="button" data-time-window="604800000">7d</button>
+            <button class="time-window-button active" type="button" data-time-window="all">All</button>
+          </div>
+          <p id="history-status" class="history-status" aria-live="polite">
+            Loading 30-day archive
+          </p>
+          <label class="sr-only" for="timeline-slider">Show reports through time</label>
+          <input
+            id="timeline-slider"
+            class="timeline-slider"
+            type="range"
+            min="0"
+            max="1"
+            value="1"
+            step="60000"
+          />
+          <div class="timeline-labels">
+            <span id="timeline-start">Oldest</span>
+            <span id="timeline-end">Now</span>
+          </div>
+          <p id="timeline-summary" class="timeline-summary" aria-live="polite">
+            Showing all reports
+          </p>
+          <section class="export-share-controls" aria-label="Export and share the current view">
+            <p class="eyebrow">Export &amp; share view</p>
+            <div class="export-share-buttons">
+              <button
+                id="export-geojson"
+                class="export-share-button"
+                type="button"
+                aria-label="Download visible reports as GeoJSON"
+              >
+                GeoJSON
+              </button>
+              <button
+                id="export-csv"
+                class="export-share-button"
+                type="button"
+                aria-label="Download visible reports as CSV"
+              >
+                CSV
+              </button>
+              <button
+                id="share-view"
+                class="export-share-button"
+                type="button"
+              >
+                Copy link
+              </button>
+            </div>
+            <input
+              id="share-url"
+              class="share-url"
+              type="url"
+              aria-label="Shareable view URL"
+              readonly
+              hidden
+            />
+            <p id="action-status" class="action-status" aria-live="polite"></p>
+          </section>
+        </section>
+      </header>
+
+      <aside id="feed-panel" class="feed-panel" aria-label="Threat report feed">
+        <div class="feed-header">
+          <div>
+            <p class="eyebrow">Intelligence feed</p>
+            <h2>Threat reports</h2>
+          </div>
+          <button
+            id="feed-close"
+            class="feed-close"
+            type="button"
+            aria-label="Collapse threat feed"
+          >
+            &times;
+          </button>
+        </div>
+        <div id="feed-list" class="feed-list" role="list">
+          <div class="feed-loading">
+            <span class="loading-ring"></span>
+            Loading live intelligence
+          </div>
+        </div>
+      </aside>
+
+      <button
+        id="feed-reopen"
+        class="feed-reopen"
+        type="button"
+        aria-controls="feed-panel"
+        aria-expanded="false"
+        aria-label="Open threat feed"
+        hidden
+      >
+        <span class="sr-only">Open threat feed</span>
+        <span class="feed-reopen-bars" aria-hidden="true"></span>
+      </button>
+
+      <div id="data-error" class="data-error" role="alert" hidden>
+        Unable to load live threat data
+      </div>
+    </main>
+
+    <script
+      src="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./app.js" defer></script>
+  </body>
+</html>

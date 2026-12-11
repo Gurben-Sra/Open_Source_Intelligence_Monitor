@@ -1,0 +1,3465 @@
+{
+  "type": "FeatureCollection",
+  "generated_at": "2026-12-11T10:45:23.963126+00:00",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.0541,
+          38.4865
+        ]
+      },
+      "properties": {
+        "id": "usgs:us7000u5k4",
+        "title": "53 km E of Onagawa Chō, Japan",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-11T07:40:24.492000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5k4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.5294,
+          28.4659
+        ]
+      },
+      "properties": {
+        "id": "usgs:us7000u5je",
+        "title": "16 km ESE of Shi Yomi, India",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-11T05:46:54.753000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5je"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.4,
+          65.228
+        ]
+      },
+      "properties": {
+        "id": "usgs:aka2026yltogv",
+        "title": "8 km NNW of Minto, Alaska",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-11T05:00:44.616000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.3795,
+          -23.8559
+        ]
+      },
+      "properties": {
+        "id": "usgs:us7000u5im",
+        "title": "south of the Fiji Islands",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-11T03:11:20.345000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5im"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          155.3498,
+          -7.0379
+        ]
+      },
+      "properties": {
+        "id": "usgs:us7000u5ic",
+        "title": "81 km S of Panguna, Papua New Guinea",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-11T02:17:07.302000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ic"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.2088,
+          46.2334
+        ]
+      },
+      "properties": {
+        "id": "usgs:us7000u5i7",
+        "title": "Kuril Islands",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-11T01:44:32.297000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5i7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.6947,
+          10.6966
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uhkr",
+        "title": "19 km ENE of Caraballeda, Venezuela",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-10T21:21:23.250000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhkr"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.4206,
+          33.8244
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uhj2",
+        "title": "296 km S of Aqqan, China",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-10T18:01:12.412000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhj2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.6829,
+          -24.0022
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uhhs",
+        "title": "44 km WNW of San Antonio de los Cobres, Argentina",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-10T16:56:47.800000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.2902,
+          -7.9559
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uhhj",
+        "title": "Pulau Pulau Tanimbar, Indonesia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-10T16:22:13.584000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.5909,
+          -3.3682
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uhgr",
+        "title": "110 km E of Gualaquiza, Ecuador",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-10T13:16:31.602000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgr"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -178.0828,
+          -18.8971
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uhgd",
+        "title": "289 km ESE of Levuka, Fiji",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-10T11:04:38.707000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.5344,
+          51.5729
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uhf7",
+        "title": "269 km ESE of Attu Station, Alaska",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-10T07:39:42.678000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhf7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          165.3717,
+          -13.8232
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uhet",
+        "title": "227 km NW of Port-Olry, Vanuatu",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-10T05:09:48.093000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -174.8281,
+          -15.4948
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uhe5",
+        "title": "121 km WNW of Hihifo, Tonga",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-10T02:07:37.210000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhe5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7425,
+          35.4048
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uhdn",
+        "title": "12 km SE of Kíssamos, Greece",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-10T00:17:23.110000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhdn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -177.4924,
+          -30.1991
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uhdh",
+        "title": "Kermadec Islands, New Zealand",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-09T23:45:49.493000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhdh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.9126,
+          4.995
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uhd0",
+        "title": "60 km W of Pizarro, Colombia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-09T22:28:35.760000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhd0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.0895,
+          -5.825
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uhct",
+        "title": "30 km S of Kimbe, Papua New Guinea",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-09T21:41:44.919000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167.0577,
+          -16.7422
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uhc0",
+        "title": "80 km SSW of Lakatoro, Vanuatu",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-09T20:21:12.165000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhc0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.4983,
+          -8.5909
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uhb3",
+        "title": "61 km SSW of Trenggalek, Indonesia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-09T18:01:23.179000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhb3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          95.0957,
+          25.2015
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uhau",
+        "title": "79 km SE of Phek, India",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-09T17:32:00.651000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhau"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          171.0758,
+          -22.3683
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uhaa",
+        "title": "southeast of the Loyalty Islands",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-09T16:47:26.248000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhaa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.199,
+          -31.2547
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uh99",
+        "title": "22 km ENE of Calingasta, Argentina",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-09T16:07:04.524000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh99"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.7123,
+          -48.8764
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uh7x",
+        "title": "western Indian-Antarctic Ridge",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-09T14:49:05.132000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7x"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.93,
+          -25.3327
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uh9k",
+        "title": "south of the Fiji Islands",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-09T14:26:08.713000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9k"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.5226,
+          -6.3793
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uh7f",
+        "title": "133 km SW of Bandar Lampung, Indonesia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-09T12:03:12.739000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7f"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.3141,
+          38.4422
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uh78",
+        "title": "121 km ENE of Murghob, Tajikistan",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-09T11:10:11.067000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh78"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.9091,
+          3.8238
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uh77",
+        "title": "268 km SSE of Tabiauan, Philippines",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-09T11:07:18.213000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.4254,
+          -6.0713
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uh70",
+        "title": "154 km WSW of Tual, Indonesia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-09T09:54:55.331000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh70"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.9016,
+          -6.9292
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uh6v",
+        "title": "25 km SSW of Lae, Papua New Guinea",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-09T09:08:54.566000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6v"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.6033,
+          50.3629
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uh6e",
+        "title": "11 km E of Mugur-Aksy, Russia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-09T07:08:28.612000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6e"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.3746,
+          10.954
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uh5u",
+        "title": "42 km NNW of Güiria, Venezuela",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-09T04:04:00.801000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh5u"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.659,
+          -2.7085
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uh2x",
+        "title": "Carlsberg Ridge",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-08T20:51:16.124000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2x"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.6372,
+          0.0628
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uh1e",
+        "title": "82 km SE of Gorontalo, Indonesia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-08T20:10:09.559000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh1e"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          155.95,
+          49.342
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ugz7",
+        "title": "148 km S of Severo-Kuril’sk, Russia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-08T14:06:51.794000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugz7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.2931,
+          -20.7143
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ugyx",
+        "title": "11 km SW of Camargo, Bolivia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-08T11:59:43.885000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2933,
+          38.2558
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ugyu",
+        "title": "17 km S of Neochórion, Greece",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-08T11:07:27.257000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.1716,
+          -7.4437
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ugxw",
+        "title": "175 km NE of Lospalos, Timor Leste",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-08T05:55:57.024000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxw"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.7435,
+          -5.2975
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ugxt",
+        "title": "120 km SSW of Kokopo, Papua New Guinea",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-08T05:12:04.543000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -173.5004,
+          -16.6883
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ugxs",
+        "title": "87 km SSE of Hihifo, Tonga",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-08T05:06:11.462000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxs"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          166.98,
+          -12.398
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ugxm",
+        "title": "174 km NNW of Sola, Vanuatu",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-08T04:18:11.701000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -172.6446,
+          -17.1496
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ugx6",
+        "title": "180 km SE of Hihifo, Tonga",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-08T01:28:51.251000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.7154,
+          -8.3377
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ugww",
+        "title": "18 km NNE of Labuan Lombok, Indonesia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-08T01:03:45.602000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.0584,
+          13.0304
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ugpu",
+        "title": "122 km NNE of Caluula, Somalia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-07T15:23:20.251000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugpu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.8516,
+          -25.8565
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug9m",
+        "title": "133 km ENE of Diego de Almagro, Chile",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-07T13:12:14.683000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.4695,
+          7.0431
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug9i",
+        "title": "2 km ESE of Tarragona, Philippines",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-07T12:22:31.600000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9i"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.5922,
+          -5.6296
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug9g",
+        "title": "100 km ESE of Madang, Papua New Guinea",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-07T12:14:09.363000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9g"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.5418,
+          -22.1442
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug99",
+        "title": "52 km NE of Calama, Chile",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-07T11:01:04.675000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug99"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.1042,
+          -0.1038
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug8f",
+        "title": "71 km S of Gorontalo, Indonesia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-07T07:10:25.624000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug8f"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.057,
+          43.4193
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug86",
+        "title": "15 km SSE of Nakashibetsu, Japan",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-07T05:57:10.027000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug86"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          166.1964,
+          -11.6247
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug7p",
+        "title": "108 km SSE of Lata, Solomon Islands",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-07T04:09:34.363000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7p"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -178.3234,
+          -18.0182
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug7h",
+        "title": "249 km E of Levuka, Fiji",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-07T03:00:27.556000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7h"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.8821,
+          15.697
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug75",
+        "title": "6 km WNW of Santa Ana Huista, Guatemala",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-07T01:08:45.021000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.613,
+          13.6002
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug6b",
+        "title": "120 km NNE of Cabodiongan, Philippines",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-06T22:22:30.645000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug6b"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          158.6338,
+          52.2657
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug5g",
+        "title": "75 km SSE of Vilyuchinsk, Russia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-06T19:50:08.038000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug5g"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.6566,
+          43.2151
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug59",
+        "title": "123 km ENE of Turpan, China",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-06T19:26:31.344000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug59"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.14,
+          2.1259
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug4w",
+        "title": "west of the Galapagos Islands",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-06T18:31:24.661000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4w"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.7149,
+          -10.3308
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug4r",
+        "title": "57 km NW of Baa, Indonesia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-06T17:33:57.347000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4r"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.0425,
+          -64.822
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug4m",
+        "title": "Antarctic Peninsula",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-06T16:17:48.233000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.1377,
+          -8.7882
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug40",
+        "title": "52 km NNW of Pante Makasar, Timor Leste",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-06T13:50:44.061000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug40"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.2432,
+          -22.0207
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug3n",
+        "title": "249 km ESE of Tadine, New Caledonia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-06T12:47:38.883000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          154.1799,
+          -9.8918
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug3j",
+        "title": "D'Entrecasteaux Islands region",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-06T12:21:33.670000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3j"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -179.8082,
+          -21.7993
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug3a",
+        "title": "Fiji region",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-06T10:00:06.288000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3a"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          154.8414,
+          -9.8613
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug36",
+        "title": "293 km SW of Gizo, Solomon Islands",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-06T09:12:24.603000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug36"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.4171,
+          -7.5563
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug2p",
+        "title": "101 km N of Baukau, Timor Leste",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-06T07:15:49.423000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug2p"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.084,
+          -6.1264
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug1q",
+        "title": "108 km NNE of Bangkalan, Indonesia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-06T06:03:19.431000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.459,
+          -8.0127
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug04",
+        "title": "88 km NW of Campo Verde, Peru",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-05T21:55:39.475000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.9919,
+          29.3134
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufzl",
+        "title": "103 km NNE of Tatsugō, Japan",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-05T20:28:38.763000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufzl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -178.2411,
+          -32.3153
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufz5",
+        "title": "south of the Kermadec Islands",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-05T19:22:37.150000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufz5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159.2687,
+          54.0502
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufxr",
+        "title": "83 km SSE of Mil’kovo, Russia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-05T15:45:13.519000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxr"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          157.5846,
+          50.957
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufxa",
+        "title": "96 km SE of Ozernovskiy, Russia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-05T13:55:59.572000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.2691,
+          3.4155
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufx6",
+        "title": "237 km SSE of Sarangani, Philippines",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-05T13:06:22.298000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx6"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.0729,
+          -21.605
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufx5",
+        "title": "55 km NNE of Tocopilla, Chile",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-05T12:46:55.631000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.8575,
+          15.863
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufwu",
+        "title": "40 km SSE of San Mateo del Mar, Mexico",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-05T10:40:51.235000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -26.1258,
+          -58.0161
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufwp",
+        "title": "South Sandwich Islands region",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-05T09:17:40.229000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwp"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.172,
+          -1.7153
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufwi",
+        "title": "23 km W of Palora, Ecuador",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-05T09:12:04.372000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.3657,
+          -56.0877
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufvn",
+        "title": "southern East Pacific Rise",
+        "category": "Disaster",
+        "severity": "red",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-05T05:49:35.412000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -173.7192,
+          -20.1677
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufuz",
+        "title": "77 km ESE of Pangai, Tonga",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-05T04:15:42.745000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuz"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.0866,
+          -8.2088
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufuw",
+        "title": "232 km E of Lospalos, Timor Leste",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-05T03:36:38.309000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuw"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          155.9043,
+          49.9926
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufui",
+        "title": "77 km SSW of Severo-Kuril’sk, Russia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-05T02:36:30.262000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufui"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -179.6413,
+          -21.8333
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufsm",
+        "title": "Fiji region",
+        "category": "Disaster",
+        "severity": "red",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-04T22:15:57.515000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.0604,
+          -6.5642
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufsb",
+        "title": "28 km S of Pandeglang, Indonesia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-04T21:37:50.242000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsb"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.571,
+          -43.8307
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufpy",
+        "title": "Prince Edward Islands region",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-04T18:30:30.971000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufpy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          164.7775,
+          -10.5212
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uflx",
+        "title": "113 km WNW of Lata, Solomon Islands",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-04T12:47:24.141000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.0112,
+          -54.2123
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufli",
+        "title": "west of Macquarie Island",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-04T11:07:07.348000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23.9314,
+          -59.6402
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufl5",
+        "title": "South Sandwich Islands region",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-04T09:18:08.230000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufl5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -166.6302,
+          52.7821
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufjc",
+        "title": "121 km S of Unalaska, Alaska",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-04T03:23:21.690000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufjc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -172.8242,
+          -15.4047
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufj9",
+        "title": "120 km ENE of Hihifo, Tonga",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-04T02:44:21.653000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufj9"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          158.9999,
+          -8.4302
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufem",
+        "title": "72 km WSW of Buala, Solomon Islands",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-03T19:25:14.899000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufem"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.375,
+          -41.7818
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ug3g",
+        "title": "southeast Indian Ridge",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-03T18:07:37.231000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3g"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.5021,
+          7.4212
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufdw",
+        "title": "7 km WNW of Tonosí, Panama",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-03T17:42:52.208000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufdw"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -171.0645,
+          -17.2074
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufbh",
+        "title": "Tonga region",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-03T16:03:11.090000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufbh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -27.3082,
+          45.7146
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uflv",
+        "title": "northern Mid-Atlantic Ridge",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-03T14:46:23.843000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.2592,
+          40.9149
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufap",
+        "title": "21 km ESE of Tosya, Turkey",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-03T12:01:41.826000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4202,
+          -8.3127
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufaj",
+        "title": "64 km NNW of Ende, Indonesia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-03T11:32:08.646000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.7645,
+          51.1625
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufaf",
+        "title": "262 km WSW of Adak, Alaska",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-03T10:59:48.966000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.6753,
+          14.1947
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufa4",
+        "title": "147 km WSW of Puerto Madero, Mexico",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-03T09:41:12.195000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.367,
+          21.39
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufa2",
+        "title": "Mariana Islands region",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-03T08:54:41.784000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          155.0048,
+          -6.6643
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uh9r",
+        "title": "65 km SW of Panguna, Papua New Guinea",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-03T07:10:10.303000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9r"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.7044,
+          -35.7254
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uf91",
+        "title": "southeast of Easter Island",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-03T02:57:05.510000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf91"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.3496,
+          -20.6352
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uf8t",
+        "title": "48 km NNE of Eimeo, Australia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-03T02:21:26.119000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf8t"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -179.7805,
+          -32.9918
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uf7v",
+        "title": "south of the Kermadec Islands",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-02T23:47:31.948000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf7v"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.8108,
+          2.9808
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uf62",
+        "title": "192 km NW of Tobelo, Indonesia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-02T20:07:10.219000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf62"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -175.6087,
+          -22.7181
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uf5f",
+        "title": "166 km SSW of ‘Ohonua, Tonga",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-02T19:05:44.330000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf5f"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.9397,
+          -32.2998
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uf4y",
+        "title": "southern Mid-Atlantic Ridge",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-02T18:20:21.809000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4y"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.7057,
+          8.6766
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uf4v",
+        "title": "30 km S of Mulatupo, Panama",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-02T17:45:12.082000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4v"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.5884,
+          -36.3028
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uf4e",
+        "title": "West Chile Rise",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-02T16:51:04.571000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4e"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -148.29,
+          62.367
+        ]
+      },
+      "properties": {
+        "id": "usgs:aka2026xvywrc",
+        "title": "64 km N of Chickaloon, Alaska",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-02T15:46:03.432000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvywrc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.9295,
+          -0.6007
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uf1n",
+        "title": "21 km W of Pariaman, Indonesia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-02T13:17:48.163000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf1n"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          156.4191,
+          50.3578
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uf17",
+        "title": "40 km SSE of Severo-Kuril’sk, Russia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-02T11:07:30.222000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.7949,
+          1.2493
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uf0z",
+        "title": "82 km NW of Ternate, Indonesia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-02T10:33:22.970000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf0z"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.7488,
+          45.3331
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uf0v",
+        "title": "225 km E of Kuril’sk, Russia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-02T10:01:41.758000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf0v"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168.9661,
+          -19.1801
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uf06",
+        "title": "51 km NW of Isangel, Vanuatu",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-02T07:01:52.301000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -150.122,
+          61.414
+        ]
+      },
+      "properties": {
+        "id": "usgs:aka2026xvdqji",
+        "title": "9 km NW of Point MacKenzie, Alaska",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-02T05:09:15.116000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          161.5842,
+          -10.2983
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ueyv",
+        "title": "40 km WNW of Kirakira, Solomon Islands",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-02T03:18:47.226000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueyv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.7926,
+          45.357
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ueys",
+        "title": "150 km E of Kuril’sk, Russia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-02T02:58:31.877000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueys"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.47,
+          59.243
+        ]
+      },
+      "properties": {
+        "id": "usgs:aka2026xuzgkh",
+        "title": "33 km WSW of Nanwalek, Alaska",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-02T02:57:25.806000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -173.8326,
+          -16.1538
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uey8",
+        "title": "22 km S of Hihifo, Tonga",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-02T01:06:23.489000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uey8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          131.8767,
+          50.0987
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uey4",
+        "title": "20 km WNW of Tyrma, Russia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-02T00:24:39.634000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uey4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          178.3405,
+          -35.9794
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uh02",
+        "title": "179 km N of Hicks Bay, New Zealand",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-01T22:04:40.615000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh02"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -174.1808,
+          -14.3001
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufaq",
+        "title": "187 km NNW of Hihifo, Tonga",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-01T18:02:50.599000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaq"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.437,
+          51.9876
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ueu4",
+        "title": "Rat Islands, Aleutian Islands, Alaska",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-01T15:59:41.743000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.3128,
+          5.3481
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ueu0",
+        "title": "13 km ESE of Bagadó, Colombia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-01T15:27:16.225000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.819,
+          43.1443
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uetq",
+        "title": "73 km S of Shikotan, Russia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-01T12:52:48.585000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetq"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4886,
+          0.1998
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uetj",
+        "title": "179 km WSW of Gorontalo, Indonesia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-01T12:11:37.376000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.6268,
+          17.7447
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ufan",
+        "title": "northern Mid-Atlantic Ridge",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-01T11:14:09.173000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.867,
+          33.472
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uesx",
+        "title": "45 km ESE of Īlām, Iran",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-01T09:56:27.454000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.0002,
+          -23.5039
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uesn",
+        "title": "south of the Fiji Islands",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-01T09:26:47.046000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.1646,
+          -8.8053
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ues2",
+        "title": "21 km NNW of Maliana, Timor Leste",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-01T07:20:46.193000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.0538,
+          -18.9213
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uepy",
+        "title": "58 km NE of Camiña, Chile",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-01T01:31:58.936000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uepy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.0133,
+          -2.7471
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ugse",
+        "title": "32 km WSW of Vanimo, Papua New Guinea",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-11-30T22:18:00.861000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugse"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          170.3679,
+          -21.4435
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uek9",
+        "title": "239 km SSE of Isangel, Vanuatu",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-11-30T17:25:27.839000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uek9"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.5825,
+          14.1818
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uej0",
+        "title": "26 km WSW of Tiquisate, Guatemala",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-11-30T15:50:25.277000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uej0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.3646,
+          -41.7984
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ueit",
+        "title": "22 km NE of El Bolsón, Argentina",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-11-30T15:16:41.751000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.6344,
+          16.4652
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uei4",
+        "title": "3 km S of Nueva Palestina, Mexico",
+        "category": "Disaster",
+        "severity": "red",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-11-30T13:35:59.722000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          157.9606,
+          53.7465
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uehm",
+        "title": "68 km NNW of Yelizovo, Russia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-11-30T10:36:40.926000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.3452,
+          23.8036
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uehk",
+        "title": "northern Mid-Atlantic Ridge",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-11-30T10:33:59.363000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169.5922,
+          -19.0523
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uehf",
+        "title": "63 km NNE of Isangel, Vanuatu",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-11-30T10:32:20.269000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          168.2714,
+          -44.4711
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uegm",
+        "title": "64 km NNW of Arthurs Point, New Zealand",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-11-30T07:49:00.239000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uegm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -178.1296,
+          -28.1181
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uegc",
+        "title": "Kermadec Islands region",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-11-30T07:12:25.239000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uegc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -154.488,
+          57.427
+        ]
+      },
+      "properties": {
+        "id": "usgs:aka2026xrjakc",
+        "title": "15 km S of Karluk, Alaska",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-11-30T03:51:59.416000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrjakc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.1265,
+          51.9239
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uee7",
+        "title": "287 km ESE of Attu Station, Alaska",
+        "category": "Disaster",
+        "severity": "red",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-11-30T03:12:50.907000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.535,
+          35.598
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uee1",
+        "title": "78 km NNW of Thang, India",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-11-30T02:48:30.339000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.529,
+          -7.5793
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ued7",
+        "title": "104 km ENE of Georgetown, Saint Helena",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-11-29T21:48:19.438000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          166.345,
+          -12.8423
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000uecw",
+        "title": "173 km NW of Sola, Vanuatu",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-11-29T20:29:07.811000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uecw"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -178.9572,
+          -33.8321
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ued3",
+        "title": "south of the Kermadec Islands",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-11-29T17:12:54.287000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.8448,
+          -6.4737
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ueex",
+        "title": "26 km SW of Ialibu, Papua New Guinea",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-11-29T11:44:27.152000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueex"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.4086,
+          -6.3683
+        ]
+      },
+      "properties": {
+        "id": "usgs:us6000ueaf",
+        "title": "52 km WNW of Finschhafen, Papua New Guinea",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-11-29T08:38:17.226000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueaf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.39583,
+          6.45306
+        ]
+      },
+      "properties": {
+        "id": "gdelt-gkg:e57b9fd396ab5280e2ec1451cbf8a9b42e3fe98b",
+        "title": "Nigerian authorities confirm large-scale data breach of world leaders' travel documents — Lagos, Lagos, Nigeria",
+        "category": "Cyberattack",
+        "severity": "red",
+        "source": "GDELT GKG",
+        "evidence_type": "media_report",
+        "source_count": 1,
+        "timestamp": "2026-12-11T10:45:00+00:00",
+        "url": "http://www.leadertelegram.com/news/world/nigerian-authorities-confirm-large-scale-data-breach-of-world-leaders-travel-documents/article_68f0413a-53ad-5c68-a19c-1150ce0247cb.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.416667,
+          51.0
+        ]
+      },
+      "properties": {
+        "id": "gdelt-gkg:755e293f32e5a6820fd03a82a382a366b497399d",
+        "title": "Nestle confirms 'customer data stolen' in cyber attack — West Sussex, West Sussex, United Kingdom",
+        "category": "Cyberattack",
+        "severity": "red",
+        "source": "GDELT GKG",
+        "evidence_type": "media_report",
+        "source_count": 1,
+        "timestamp": "2026-12-11T10:45:00+00:00",
+        "url": "https://www.liverpoolecho.co.uk/news/uk-world-news/nestle-confirms-customer-data-stolen-35040881"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0,
+          49.75
+        ]
+      },
+      "properties": {
+        "id": "gdelt-gkg:4e12585edbd453f5c298a620aa87caa49100bc33",
+        "title": "'Extremely forceful' cyberattack hits Czech interior ministry, disrupts several public services — Czech Republic",
+        "category": "Cyberattack",
+        "severity": "amber",
+        "source": "GDELT GKG",
+        "evidence_type": "media_report",
+        "source_count": 1,
+        "timestamp": "2026-12-11T10:45:00+00:00",
+        "url": "https://timesofindia.indiatimes.com/world/europe/extremely-forceful-cyberattack-hits-czech-interior-ministry-disrupts-several-public-services/articleshow/136650413.cms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.0,
+          47.0
+        ]
+      },
+      "properties": {
+        "id": "gdelt-gkg:72d393082a0dc69a3cad7661299900211cf69ab9",
+        "title": "Nestlé confirms employee and consumer data stolen in cyberattack — Switzerland",
+        "category": "Cyberattack",
+        "severity": "red",
+        "source": "GDELT GKG",
+        "evidence_type": "media_report",
+        "source_count": 1,
+        "timestamp": "2026-12-11T10:45:00+00:00",
+        "url": "https://www.bakeryandsnacks.com/Article/2026/12/10/nestle-confirms-employee-and-consumer-data-stolen-in-cyberattack/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6156,
+          55.7522
+        ]
+      },
+      "properties": {
+        "id": "gdelt-event:1337531972",
+        "title": "Russian nuclear plant blast killed scientists behind experimental military project, documents show — Moscow, Moskva, Russia",
+        "category": "Conflict",
+        "severity": "red",
+        "source": "GDELT Events + GKG",
+        "evidence_type": "media_report",
+        "source_count": 1,
+        "article_count": 6,
+        "timestamp": "2026-12-11T10:45:00+00:00",
+        "url": "https://cyprusnews.eu/cnn-kosmos/russian-nuclear-plant-blast-killed-scientists-behind-experimental-military-project-documents-show/",
+        "event_code": "190",
+        "mention_count": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.3235,
+          54.9358
+        ]
+      },
+      "properties": {
+        "id": "gdelt-event:1337531974",
+        "title": "Two scientists killed in Russian nuclear plant explosion 'were working on experimental weapons' — Sarov, Nizhegorodskaya Oblast', Russia",
+        "category": "Conflict",
+        "severity": "red",
+        "source": "GDELT Events + GKG",
+        "evidence_type": "media_report",
+        "source_count": 1,
+        "article_count": 10,
+        "timestamp": "2026-12-11T10:45:00+00:00",
+        "url": "https://www.independent.co.uk/news/world/europe/sarov-nuclear-explosion-russia-weapons-b3100223.html",
+        "event_code": "190",
+        "mention_count": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5167,
+          50.4333
+        ]
+      },
+      "properties": {
+        "id": "gdelt-event:1337532348",
+        "title": "Five years into the Ukraine war, Putin's meat grinder is losing more Russian troops than ever — Kyiv, Kyyiv, Misto, Ukraine",
+        "category": "Conflict",
+        "severity": "red",
+        "source": "GDELT Events + GKG",
+        "evidence_type": "media_report",
+        "source_count": 1,
+        "article_count": 4,
+        "timestamp": "2026-12-11T10:45:00+00:00",
+        "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-putin-russian-troops-war-casualties-map-donetsk-b3100091.html",
+        "event_code": "190",
+        "mention_count": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2395,
+          30.0525
+        ]
+      },
+      "properties": {
+        "id": "gdelt-event:1337532498",
+        "title": "\"Won't perform last rites until FIR registered against culprits\": Laljit Bhullar's wife alleges murder, seeks CBI probe — High Court, Al Qahirah, Egypt",
+        "category": "Conflict",
+        "severity": "red",
+        "source": "GDELT Events + GKG",
+        "evidence_type": "media_report",
+        "source_count": 1,
+        "article_count": 1,
+        "timestamp": "2026-12-11T10:45:00+00:00",
+        "url": "http://www.calcuttanews.net/news/279497291/wont-perform-last-rites-until-fir-registered-against-culprits-laljit-bhullar-wife-alleges-murder-seeks-cbi-probe",
+        "event_code": "190",
+        "mention_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.7489,
+          35.7449
+        ]
+      },
+      "properties": {
+        "id": "gdelt-event:1337532577",
+        "title": "Mother-of-two nurse killed by child-abusing murderer in notorious for-profit prison — Tennessee, United States",
+        "category": "Conflict",
+        "severity": "red",
+        "source": "GDELT Events + GKG",
+        "evidence_type": "media_report",
+        "source_count": 1,
+        "article_count": 2,
+        "timestamp": "2026-12-11T10:45:00+00:00",
+        "url": "https://www.the-independent.com/news/world/americas/crime/tennessee-prison-nurse-killed-by-inmate-corecivic-b3100653.html",
+        "event_code": "190",
+        "mention_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.567,
+          -34.2333
+        ]
+      },
+      "properties": {
+        "id": "gdelt-gkg:09185e37a99ec9c332e075d54bf88d3365c5cd84",
+        "title": "David Jones suffers cyber attack, customer details exposed in latest wave of corporate breaches — Monash, South Australia, Australia",
+        "category": "Cyberattack",
+        "severity": "red",
+        "source": "GDELT GKG",
+        "evidence_type": "media_report",
+        "source_count": 1,
+        "timestamp": "2026-12-11T10:30:00+00:00",
+        "url": "https://www.perthnow.com.au/news/david-jones-suffers-cyber-attack-customer-details-exposed-in-latest-wave-of-corporate-breaches-c-23288180"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.0,
+          56.0
+        ]
+      },
+      "properties": {
+        "id": "gdelt-gkg:e54b4f305843a2ad5bca74d18f8e908955752d27",
+        "title": "Internal email reveals: Novo fired top IT executive and scrapped controversial structure following cyberattack — Denmark",
+        "category": "Cyberattack",
+        "severity": "amber",
+        "source": "GDELT GKG",
+        "evidence_type": "media_report",
+        "source_count": 1,
+        "timestamp": "2026-12-11T10:30:00+00:00",
+        "url": "https://ing.dk/artikel/internal-email-reveals-novo-fired-top-it-executive-and-scrapped-controversial-structure-following"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.0,
+          8.0
+        ]
+      },
+      "properties": {
+        "id": "gdelt-gkg:ab6f1e08c1cd3dd1f305541bf14bf8cc08c8bd1a",
+        "title": "Ghana replaces flawed visa system which researchers found vulnerable to hackers — Ghana",
+        "category": "Cyberattack",
+        "severity": "amber",
+        "source": "GDELT GKG",
+        "evidence_type": "media_report",
+        "source_count": 1,
+        "timestamp": "2026-12-11T10:15:00+00:00",
+        "url": "https://www.graphic.com.gh/international/international-news/ghana-replaces-flawed-visa-system-after-security-breach.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.217,
+          -33.8833
+        ]
+      },
+      "properties": {
+        "id": "gdelt-gkg:62d4c25f0543996db8488831022e2311943e2758",
+        "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy — Sydney, New South Wales, Australia",
+        "category": "Cyberattack",
+        "severity": "amber",
+        "source": "GDELT GKG",
+        "evidence_type": "media_report",
+        "source_count": 1,
+        "timestamp": "2026-12-11T10:15:00+00:00",
+        "url": "https://www.channelnewsasia.com/world/australia-pm-meet-ai-ceos-cyberattacks-threatens-economy-6708931"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.5089,
+          40.314
+        ]
+      },
+      "properties": {
+        "id": "gdelt-gkg:c5b587f535b3e5645c0027df63c706d5b289dacd",
+        "title": "Hackers target state unemployment website, worker data compromised — New Jersey, United States",
+        "category": "Cyberattack",
+        "severity": "red",
+        "source": "GDELT GKG",
+        "evidence_type": "media_report",
+        "source_count": 1,
+        "timestamp": "2026-12-11T10:15:00+00:00",
+        "url": "https://cedarnews.net/newstasks/1268174/hackers-target-state-unemployment-website-worker-data/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.0,
+          -42.0
+        ]
+      },
+      "properties": {
+        "id": "gdelt-gkg:25ac59cb62122afc7263341e2f41a4bb9963edcc",
+        "title": "Unprecedented as NZ central bank shuts down amidst cyber attack threats — New Zealand",
+        "category": "Cyberattack",
+        "severity": "amber",
+        "source": "GDELT GKG",
+        "evidence_type": "media_report",
+        "source_count": 1,
+        "timestamp": "2026-12-11T10:15:00+00:00",
+        "url": "https://www.indianweekender.co.nz/news/reserve-bank-of-nz-takes-website-offline-over-cybersecurity-threat"
+      }
+    }
+  ]
+}
