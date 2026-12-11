@@ -16,7 +16,11 @@
     <main class="dashboard">
       <div id="map" role="application" aria-label="Global live threat map"></div>
 
-      <header class="control-panel" aria-label="Threat filters">
+      <header
+        id="control-panel"
+        class="control-panel"
+        aria-label="Threat filters"
+      >
         <div class="brand-row">
           <div class="brand-mark" aria-hidden="true">
             <span></span>
@@ -26,15 +30,15 @@
             <h1>Sentinel</h1>
           </div>
           <button
-            id="feed-toggle"
+            id="control-toggle"
             class="panel-toggle"
             type="button"
-            aria-controls="feed-panel"
+            aria-controls="control-panel"
             aria-expanded="true"
-            title="Toggle threat feed"
+            title="Toggle Sentinel controls"
           >
             <span class="panel-toggle-bars" aria-hidden="true"></span>
-            <span class="sr-only">Toggle threat feed</span>
+            <span class="sr-only">Toggle Sentinel controls</span>
           </button>
         </div>
 

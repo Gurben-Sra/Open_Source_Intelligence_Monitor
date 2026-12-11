@@ -8,6 +8,7 @@ const STALE_AFTER_MS = 30 * 60 * 1000;
 const HISTORY_RETENTION_MS = 30 * 24 * 60 * 60 * 1000;
 const ALERT_RULE_STORAGE_KEY = "sentinel-monitored-area";
 const THREAT_SOURCE_ID = "threats";
+const MOBILE_LAYOUT = window.matchMedia("(max-width: 760px)");
 const SEVERITY_COLORS = {
   red: "#ff3b30",
   amber: "#ff9500",
@@ -49,7 +50,8 @@ const feedPanel = document.querySelector("#feed-panel");
 const feedList = document.querySelector("#feed-list");
 const feedReopen = document.querySelector("#feed-reopen");
 const feedClose = document.querySelector("#feed-close");
-const feedToggle = document.querySelector("#feed-toggle");
+const controlPanel = document.querySelector("#control-panel");
+const controlToggle = document.querySelector("#control-toggle");
 const dataError = document.querySelector("#data-error");
 const feedStatus = document.querySelector("#feed-status");
 const feedStatusText = document.querySelector("#feed-status-text");
@@ -1347,15 +1349,32 @@ function expandFeed() {
   feedPanel.classList.remove("collapsed");
   feedReopen.hidden = true;
   feedReopen.setAttribute("aria-expanded", "true");
-  if (feedToggle) feedToggle.setAttribute("aria-expanded", "true");
 }
 
 function collapseFeed() {
   feedPanel.classList.add("collapsed");
   feedReopen.hidden = false;
   feedReopen.setAttribute("aria-expanded", "false");
-  if (feedToggle) feedToggle.setAttribute("aria-expanded", "false");
 }
+
+function setControlPanelExpanded(expanded) {
+  controlPanel.classList.toggle("expanded", expanded);
+  controlToggle.setAttribute("aria-expanded", String(expanded));
+}
+
+function applyResponsivePanelDefaults(isMobile) {
+  setControlPanelExpanded(!isMobile);
+  if (isMobile) {
+    collapseFeed();
+  } else {
+    expandFeed();
+  }
+}
+
+applyResponsivePanelDefaults(MOBILE_LAYOUT.matches);
+MOBILE_LAYOUT.addEventListener("change", (event) => {
+  applyResponsivePanelDefaults(event.matches);
+});
 
 watchRule = readWatchRule();
 updateWatchControls();
@@ -1363,12 +1382,8 @@ watchToggle.addEventListener("click", toggleWatch);
 
 feedClose.addEventListener("click", collapseFeed);
 feedReopen.addEventListener("click", expandFeed);
-feedToggle?.addEventListener("click", () => {
-  if (feedPanel.classList.contains("collapsed")) {
-    expandFeed();
-  } else {
-    collapseFeed();
-  }
+controlToggle.addEventListener("click", () => {
+  setControlPanelExpanded(!controlPanel.classList.contains("expanded"));
 });
 
 for (const button of filterButtons) {

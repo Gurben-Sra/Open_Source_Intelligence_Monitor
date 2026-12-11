@@ -581,13 +581,15 @@ button {
   overflow: hidden;
   transition:
     transform 240ms ease,
-    opacity 180ms ease;
+    opacity 180ms ease,
+    visibility 240ms;
 }
 
 .feed-panel.collapsed {
   transform: translateX(calc(100% + 24px));
   opacity: 0;
   pointer-events: none;
+  visibility: hidden;
 }
 
 .feed-header {
@@ -935,6 +937,10 @@ button {
     max-height: calc(100dvh - 20px);
     overflow-x: hidden;
     overflow-y: auto;
+  }
+
+  .control-panel:not(.expanded) > :not(.brand-row) {
+    display: none;
   }
 
   .brand-row {

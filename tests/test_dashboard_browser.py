@@ -218,7 +218,7 @@ class DashboardBrowserTests(unittest.TestCase):
         )
         try:
             page.goto(self.base_url, wait_until="domcontentloaded")
-            page.locator("#feed-list .feed-item").first.wait_for()
+            page.locator("#feed-list .feed-item").first.wait_for(state="attached")
 
             self.assertEqual(page.locator("#red-count").inner_text(), "1")
             self.assertEqual(page.locator("#amber-count").inner_text(), "2")
@@ -247,6 +247,79 @@ class DashboardBrowserTests(unittest.TestCase):
 
             page.get_by_role("button", name="Collapse threat feed").click()
             self.assertIn("collapsed", page.locator("#feed-panel").get_attribute("class"))
+            page.get_by_role("button", name="Open threat feed").click()
+            self.assertNotIn(
+                "collapsed",
+                page.locator("#feed-panel").get_attribute("class"),
+            )
+        finally:
+            page.close()
+
+    def test_mobile_starts_with_map_visible_and_panels_collapsible(self):
+        page = self.browser.new_page(
+            viewport={"width": 390, "height": 844},
+            is_mobile=True,
+            has_touch=True,
+        )
+        page.add_init_script(MAPLIBRE_STUB)
+        page.route(
+            "https://unpkg.com/**",
+            lambda route: route.fulfill(
+                status=200,
+                content_type="text/javascript",
+                body="",
+            ),
+        )
+        try:
+            page.goto(self.base_url, wait_until="domcontentloaded")
+            page.locator("#feed-list .feed-item").first.wait_for(state="attached")
+
+            self.assertNotIn(
+                "expanded",
+                page.locator("#control-panel").get_attribute("class"),
+            )
+            self.assertEqual(
+                page.locator(".status-row").evaluate(
+                    "element => getComputedStyle(element).display"
+                ),
+                "none",
+            )
+            self.assertIn(
+                "collapsed",
+                page.locator("#feed-panel").get_attribute("class"),
+            )
+            self.assertTrue(page.get_by_role("button", name="Open threat feed").is_visible())
+            self.assertEqual(
+                page.locator("#map").evaluate(
+                    "element => [element.clientWidth, element.clientHeight]"
+                ),
+                [390, 844],
+            )
+
+            menu_toggle = page.get_by_role(
+                "button",
+                name="Toggle Sentinel controls",
+            )
+            self.assertEqual(menu_toggle.get_attribute("aria-expanded"), "false")
+            menu_toggle.click()
+            self.assertIn(
+                "expanded",
+                page.locator("#control-panel").get_attribute("class"),
+            )
+            self.assertEqual(menu_toggle.get_attribute("aria-expanded"), "true")
+            self.assertNotEqual(
+                page.locator(".status-row").evaluate(
+                    "element => getComputedStyle(element).display"
+                ),
+                "none",
+            )
+            menu_toggle.click()
+            self.assertNotIn(
+                "expanded",
+                page.locator("#control-panel").get_attribute("class"),
+            )
+            self.assertEqual(menu_toggle.get_attribute("aria-expanded"), "false")
+
             page.get_by_role("button", name="Open threat feed").click()
             self.assertNotIn(
                 "collapsed",

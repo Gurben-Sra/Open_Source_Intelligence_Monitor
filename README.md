@@ -94,6 +94,10 @@ The browser refreshes the feeds every five minutes. Watch rules are stored in
 the current browser and only detect newly observed feed IDs while the dashboard
 is open; they do not run as a background service.
 
+On mobile screens, the Sentinel filter menu and report feed start collapsed so
+the map remains visible. Use the menu button beside the title or the feed button
+to open either panel.
+
 ## Data sources and interpretation
 
 | Source | Data used | Interpretation and limitations |
