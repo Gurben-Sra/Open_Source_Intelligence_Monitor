@@ -1,7 +1,176 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-11T10:45:23.963126+00:00",
+  "generated_at": "2026-12-12T06:25:49.553401+00:00",
+  "checked_at": "2026-12-12T06:25:49.553401+00:00",
+  "source_health": {
+    "USGS": {
+      "status": "available",
+      "last_success_at": "2026-12-12T06:25:49.553401+00:00"
+    },
+    "GDELT": {
+      "status": "available",
+      "last_success_at": "2026-12-12T06:25:49.553401+00:00"
+    },
+    "NRC": {
+      "status": "unavailable",
+      "last_success_at": null
+    }
+  },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.9608,
+          -9.706
+        ]
+      },
+      "properties": {
+        "id": "usgs:us7000u5sj",
+        "title": "247 km SSW of Cilacap, Indonesia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-12T03:25:35.187000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5sj",
+        "classification_method": "USGS magnitude threshold"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.7571,
+          2.7403
+        ]
+      },
+      "properties": {
+        "id": "usgs:us7000u5s0",
+        "title": "178 km NW of Tobelo, Indonesia",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-12T01:20:31.651000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s0",
+        "classification_method": "USGS magnitude threshold"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169.231,
+          -20.8535
+        ]
+      },
+      "properties": {
+        "id": "usgs:us7000u5p8",
+        "title": "145 km S of Isangel, Vanuatu",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-11T19:02:14.164000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5p8",
+        "classification_method": "USGS magnitude threshold"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.8271,
+          4.3731
+        ]
+      },
+      "properties": {
+        "id": "usgs:us7000u5m4",
+        "title": "120 km SSE of Sarangani, Philippines",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-11T16:24:55.582000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5m4",
+        "classification_method": "USGS magnitude threshold"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.1856,
+          37.2411
+        ]
+      },
+      "properties": {
+        "id": "usgs:us7000u5ly",
+        "title": "104 km E of Tomioka, Japan",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-11T15:53:29.259000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ly",
+        "classification_method": "USGS magnitude threshold"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.9356,
+          51.6345
+        ]
+      },
+      "properties": {
+        "id": "usgs:us7000u5lg",
+        "title": "238 km W of Adak, Alaska",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-11T13:20:00.264000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
+        "classification_method": "USGS magnitude threshold"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.998,
+          41.6642
+        ]
+      },
+      "properties": {
+        "id": "usgs:us7000u5ld",
+        "title": "77 km ENE of Mutsu, Japan",
+        "category": "Disaster",
+        "severity": "amber",
+        "source": "USGS",
+        "evidence_type": "official_feed",
+        "source_count": 1,
+        "timestamp": "2026-12-11T12:58:22.665000+00:00",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld",
+        "classification_method": "USGS magnitude threshold"
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
@@ -20,7 +189,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-11T07:40:24.492000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5k4"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5k4",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -41,7 +211,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-11T05:46:54.753000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5je"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5je",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -62,7 +233,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-11T05:00:44.616000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -83,7 +255,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-11T03:11:20.345000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5im"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5im",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -104,7 +277,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-11T02:17:07.302000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ic"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ic",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -125,7 +299,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-11T01:44:32.297000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5i7"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5i7",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -146,7 +321,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-10T21:21:23.250000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhkr"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhkr",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -167,7 +343,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-10T18:01:12.412000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhj2"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhj2",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -188,7 +365,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-10T16:56:47.800000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhs"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhs",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -209,7 +387,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-10T16:22:13.584000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -230,7 +409,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-10T13:16:31.602000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgr"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgr",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -251,7 +431,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-10T11:04:38.707000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgd"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgd",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -272,7 +453,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-10T07:39:42.678000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhf7"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhf7",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -293,7 +475,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-10T05:09:48.093000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhet"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhet",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -314,7 +497,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-10T02:07:37.210000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhe5"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhe5",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -335,7 +519,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-10T00:17:23.110000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhdn"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhdn",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -356,7 +541,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-09T23:45:49.493000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhdh"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhdh",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -377,7 +563,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-09T22:28:35.760000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhd0"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhd0",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -398,7 +585,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-09T21:41:44.919000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhct"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhct",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -419,7 +607,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-09T20:21:12.165000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhc0"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhc0",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -440,7 +629,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-09T18:01:23.179000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhb3"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhb3",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -461,7 +651,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-09T17:32:00.651000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhau"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhau",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -482,7 +673,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-09T16:47:26.248000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhaa"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhaa",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -503,7 +695,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-09T16:07:04.524000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh99"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh99",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -524,7 +717,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-09T14:49:05.132000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7x"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7x",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -545,7 +739,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-09T14:26:08.713000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9k"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9k",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -566,7 +761,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-09T12:03:12.739000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7f"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7f",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -587,7 +783,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-09T11:10:11.067000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh78"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh78",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -608,7 +805,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-09T11:07:18.213000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -629,7 +827,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-09T09:54:55.331000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh70"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh70",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -650,7 +849,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-09T09:08:54.566000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6v"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6v",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -671,7 +871,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-09T07:08:28.612000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6e"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6e",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -692,7 +893,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-09T04:04:00.801000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh5u"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh5u",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -713,7 +915,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-08T20:51:16.124000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2x"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2x",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -734,7 +937,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-08T20:10:09.559000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh1e"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh1e",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -755,7 +959,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-08T14:06:51.794000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugz7"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugz7",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -776,7 +981,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-08T11:59:43.885000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyx"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyx",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -797,7 +1003,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-08T11:07:27.257000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyu"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyu",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -818,7 +1025,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-08T05:55:57.024000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxw"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxw",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -839,7 +1047,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-08T05:12:04.543000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxt"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxt",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -860,7 +1069,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-08T05:06:11.462000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxs"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxs",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -881,7 +1091,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-08T04:18:11.701000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxm"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxm",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -902,7 +1113,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-08T01:28:51.251000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx6"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx6",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -923,7 +1135,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-08T01:03:45.602000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -944,7 +1157,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-07T15:23:20.251000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugpu"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugpu",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -965,7 +1179,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-07T13:12:14.683000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -986,7 +1201,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-07T12:22:31.600000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9i"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9i",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1007,7 +1223,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-07T12:14:09.363000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9g"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9g",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1028,7 +1245,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-07T11:01:04.675000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug99"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug99",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1049,7 +1267,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-07T07:10:25.624000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug8f"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug8f",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1070,7 +1289,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-07T05:57:10.027000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug86"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug86",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1091,7 +1311,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-07T04:09:34.363000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7p"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7p",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1112,7 +1333,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-07T03:00:27.556000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7h"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7h",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1133,7 +1355,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-07T01:08:45.021000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1154,7 +1377,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-06T22:22:30.645000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug6b"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug6b",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1175,7 +1399,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-06T19:50:08.038000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug5g"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug5g",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1196,7 +1421,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-06T19:26:31.344000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug59"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug59",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1217,7 +1443,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-06T18:31:24.661000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4w"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4w",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1238,7 +1465,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-06T17:33:57.347000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4r"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4r",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1259,7 +1487,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-06T16:17:48.233000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4m"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4m",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1280,7 +1509,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-06T13:50:44.061000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug40"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug40",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1301,7 +1531,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-06T12:47:38.883000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3n"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3n",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1322,7 +1553,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-06T12:21:33.670000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3j"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3j",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1343,7 +1575,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-06T10:00:06.288000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3a"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3a",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1364,7 +1597,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-06T09:12:24.603000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug36"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug36",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1385,7 +1619,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-06T07:15:49.423000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug2p"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug2p",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1406,7 +1641,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-06T06:03:19.431000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1427,7 +1663,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-05T21:55:39.475000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1448,7 +1685,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-05T20:28:38.763000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufzl"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufzl",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1469,7 +1707,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-05T19:22:37.150000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufz5"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufz5",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1490,7 +1729,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-05T15:45:13.519000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxr"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxr",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1511,7 +1751,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-05T13:55:59.572000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxa"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxa",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1532,7 +1773,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-05T13:06:22.298000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx6"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx6",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1553,7 +1795,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-05T12:46:55.631000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx5"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx5",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1574,7 +1817,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-05T10:40:51.235000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwu"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwu",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1595,7 +1839,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-05T09:17:40.229000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwp"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwp",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1616,7 +1861,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-05T09:12:04.372000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwi"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwi",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1637,7 +1883,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-05T05:49:35.412000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1658,7 +1905,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-05T04:15:42.745000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuz"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuz",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1679,7 +1927,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-05T03:36:38.309000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuw"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuw",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1700,7 +1949,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-05T02:36:30.262000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufui"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufui",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1721,7 +1971,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-04T22:15:57.515000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1742,7 +1993,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-04T21:37:50.242000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsb"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsb",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1763,7 +2015,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-04T18:30:30.971000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufpy"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufpy",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1784,7 +2037,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-04T12:47:24.141000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflx"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflx",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1805,7 +2059,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-04T11:07:07.348000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufli"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufli",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1826,7 +2081,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-04T09:18:08.230000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufl5"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufl5",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1847,7 +2103,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-04T03:23:21.690000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufjc"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufjc",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1868,7 +2125,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-04T02:44:21.653000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufj9"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufj9",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1889,7 +2147,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-03T19:25:14.899000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufem"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufem",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1910,7 +2169,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-03T18:07:37.231000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3g"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3g",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1931,7 +2191,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-03T17:42:52.208000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufdw"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufdw",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1952,7 +2213,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-03T16:03:11.090000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufbh"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufbh",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1973,7 +2235,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-03T14:46:23.843000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflv"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflv",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -1994,7 +2257,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-03T12:01:41.826000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2015,7 +2279,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-03T11:32:08.646000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaj"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaj",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2036,7 +2301,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-03T10:59:48.966000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaf"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaf",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2057,7 +2323,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-03T09:41:12.195000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa4"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa4",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2078,7 +2345,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-03T08:54:41.784000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa2"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa2",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2099,7 +2367,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-03T07:10:10.303000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9r"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9r",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2120,7 +2389,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-03T02:57:05.510000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf91"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf91",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2141,7 +2411,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-03T02:21:26.119000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf8t"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf8t",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2162,28 +2433,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-02T23:47:31.948000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf7v"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          126.8108,
-          2.9808
-        ]
-      },
-      "properties": {
-        "id": "usgs:us6000uf62",
-        "title": "192 km NW of Tobelo, Indonesia",
-        "category": "Disaster",
-        "severity": "amber",
-        "source": "USGS",
-        "evidence_type": "official_feed",
-        "source_count": 1,
-        "timestamp": "2026-12-02T20:07:10.219000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf62"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf7v",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2204,7 +2455,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-02T19:05:44.330000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf5f"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf5f",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2225,7 +2477,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-02T18:20:21.809000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4y"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4y",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2246,7 +2499,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-02T17:45:12.082000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4v"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4v",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2267,7 +2521,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-02T16:51:04.571000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4e"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4e",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2288,7 +2543,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-02T15:46:03.432000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvywrc"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvywrc",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2309,7 +2565,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-02T13:17:48.163000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf1n"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf1n",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2330,7 +2587,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-02T11:07:30.222000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf17"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf17",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2351,7 +2609,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-02T10:33:22.970000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf0z"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf0z",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2372,7 +2631,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-02T10:01:41.758000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf0v"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf0v",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2393,7 +2653,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-02T07:01:52.301000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf06"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf06",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2414,7 +2675,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-02T05:09:15.116000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2435,7 +2697,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-02T03:18:47.226000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueyv"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueyv",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2456,7 +2719,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-02T02:58:31.877000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueys"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueys",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2477,7 +2741,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-02T02:57:25.806000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2498,7 +2763,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-02T01:06:23.489000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uey8"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uey8",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2519,7 +2785,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-02T00:24:39.634000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uey4"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uey4",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2540,7 +2807,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-01T22:04:40.615000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh02"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh02",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2561,7 +2829,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-01T18:02:50.599000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaq"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaq",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2582,7 +2851,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-01T15:59:41.743000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu4"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu4",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2603,7 +2873,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-01T15:27:16.225000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu0"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu0",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2624,7 +2895,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-01T12:52:48.585000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetq"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetq",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2645,7 +2917,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-01T12:11:37.376000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetj"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetj",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2666,7 +2939,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-01T11:14:09.173000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufan"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufan",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2687,7 +2961,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-01T09:56:27.454000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesx"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesx",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2708,7 +2983,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-01T09:26:47.046000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesn"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesn",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2729,7 +3005,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-01T07:20:46.193000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues2"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues2",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2750,7 +3027,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-12-01T01:31:58.936000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uepy"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uepy",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2771,7 +3049,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-11-30T22:18:00.861000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugse"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugse",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2792,7 +3071,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-11-30T17:25:27.839000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uek9"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uek9",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2813,7 +3093,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-11-30T15:50:25.277000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uej0"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uej0",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2834,7 +3115,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-11-30T15:16:41.751000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueit"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueit",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2855,7 +3137,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-11-30T13:35:59.722000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2876,7 +3159,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-11-30T10:36:40.926000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehm"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehm",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2897,7 +3181,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-11-30T10:33:59.363000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehk"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehk",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2918,7 +3203,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-11-30T10:32:20.269000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehf"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehf",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2939,7 +3225,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-11-30T07:49:00.239000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uegm"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uegm",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2960,7 +3247,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-11-30T07:12:25.239000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uegc"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uegc",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -2981,7 +3269,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-11-30T03:51:59.416000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrjakc"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrjakc",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -3002,7 +3291,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-11-30T03:12:50.907000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -3023,7 +3313,8 @@
         "evidence_type": "official_feed",
         "source_count": 1,
         "timestamp": "2026-11-30T02:48:30.339000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1"
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1",
+        "classification_method": "USGS magnitude threshold"
       }
     },
     {
@@ -3031,167 +3322,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -13.529,
-          -7.5793
+          134.0,
+          -20.0
         ]
       },
       "properties": {
-        "id": "usgs:us6000ued7",
-        "title": "104 km ENE of Georgetown, Saint Helena",
-        "category": "Disaster",
-        "severity": "amber",
-        "source": "USGS",
-        "evidence_type": "official_feed",
-        "source_count": 1,
-        "timestamp": "2026-11-29T21:48:19.438000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued7"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          166.345,
-          -12.8423
-        ]
-      },
-      "properties": {
-        "id": "usgs:us6000uecw",
-        "title": "173 km NW of Sola, Vanuatu",
-        "category": "Disaster",
-        "severity": "amber",
-        "source": "USGS",
-        "evidence_type": "official_feed",
-        "source_count": 1,
-        "timestamp": "2026-11-29T20:29:07.811000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uecw"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -178.9572,
-          -33.8321
-        ]
-      },
-      "properties": {
-        "id": "usgs:us6000ued3",
-        "title": "south of the Kermadec Islands",
-        "category": "Disaster",
-        "severity": "amber",
-        "source": "USGS",
-        "evidence_type": "official_feed",
-        "source_count": 1,
-        "timestamp": "2026-11-29T17:12:54.287000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued3"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          143.8448,
-          -6.4737
-        ]
-      },
-      "properties": {
-        "id": "usgs:us6000ueex",
-        "title": "26 km SW of Ialibu, Papua New Guinea",
-        "category": "Disaster",
-        "severity": "amber",
-        "source": "USGS",
-        "evidence_type": "official_feed",
-        "source_count": 1,
-        "timestamp": "2026-11-29T11:44:27.152000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueex"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          147.4086,
-          -6.3683
-        ]
-      },
-      "properties": {
-        "id": "usgs:us6000ueaf",
-        "title": "52 km WNW of Finschhafen, Papua New Guinea",
-        "category": "Disaster",
-        "severity": "amber",
-        "source": "USGS",
-        "evidence_type": "official_feed",
-        "source_count": 1,
-        "timestamp": "2026-11-29T08:38:17.226000+00:00",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueaf"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          3.39583,
-          6.45306
-        ]
-      },
-      "properties": {
-        "id": "gdelt-gkg:e57b9fd396ab5280e2ec1451cbf8a9b42e3fe98b",
-        "title": "Nigerian authorities confirm large-scale data breach of world leaders' travel documents — Lagos, Lagos, Nigeria",
-        "category": "Cyberattack",
-        "severity": "red",
-        "source": "GDELT GKG",
-        "evidence_type": "media_report",
-        "source_count": 1,
-        "timestamp": "2026-12-11T10:45:00+00:00",
-        "url": "http://www.leadertelegram.com/news/world/nigerian-authorities-confirm-large-scale-data-breach-of-world-leaders-travel-documents/article_68f0413a-53ad-5c68-a19c-1150ce0247cb.html"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.416667,
-          51.0
-        ]
-      },
-      "properties": {
-        "id": "gdelt-gkg:755e293f32e5a6820fd03a82a382a366b497399d",
-        "title": "Nestle confirms 'customer data stolen' in cyber attack — West Sussex, West Sussex, United Kingdom",
-        "category": "Cyberattack",
-        "severity": "red",
-        "source": "GDELT GKG",
-        "evidence_type": "media_report",
-        "source_count": 1,
-        "timestamp": "2026-12-11T10:45:00+00:00",
-        "url": "https://www.liverpoolecho.co.uk/news/uk-world-news/nestle-confirms-customer-data-stolen-35040881"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          15.0,
-          49.75
-        ]
-      },
-      "properties": {
-        "id": "gdelt-gkg:4e12585edbd453f5c298a620aa87caa49100bc33",
-        "title": "'Extremely forceful' cyberattack hits Czech interior ministry, disrupts several public services — Czech Republic",
+        "id": "gdelt-gkg:3280f21a5119a3e8b39cc8bd55f754197c1172f0",
+        "title": "Woolworths restores Everyday Rewards program for millions of Aussies after a cyber-attack forced the supermarket giant offline and left store shelves bare — Northern Territory, Northern Territory, Australia",
         "category": "Cyberattack",
         "severity": "amber",
         "source": "GDELT GKG",
         "evidence_type": "media_report",
+        "classification_method": "GDELT headline keyword rules",
         "source_count": 1,
-        "timestamp": "2026-12-11T10:45:00+00:00",
-        "url": "https://timesofindia.indiatimes.com/world/europe/extremely-forceful-cyberattack-hits-czech-interior-ministry-disrupts-several-public-services/articleshow/136650413.cms"
+        "timestamp": "2026-12-12T06:30:00+00:00",
+        "url": "https://www.dailymail.com/news/article-16364185/woolworths-cyberattack-everyday-rewards-supply-shortages.html"
       }
     },
     {
@@ -3199,20 +3344,21 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          8.0,
-          47.0
+          -76.7902,
+          39.0724
         ]
       },
       "properties": {
-        "id": "gdelt-gkg:72d393082a0dc69a3cad7661299900211cf69ab9",
-        "title": "Nestlé confirms employee and consumer data stolen in cyberattack — Switzerland",
+        "id": "gdelt-gkg:5bd1312600fdd43e2bcac8320020ae4c1d4d416b",
+        "title": "Maryland declares emergency over cyberattack on jobless benefits system — Maryland, United States",
         "category": "Cyberattack",
-        "severity": "red",
+        "severity": "amber",
         "source": "GDELT GKG",
         "evidence_type": "media_report",
+        "classification_method": "GDELT headline keyword rules",
         "source_count": 1,
-        "timestamp": "2026-12-11T10:45:00+00:00",
-        "url": "https://www.bakeryandsnacks.com/Article/2026/12/10/nestle-confirms-employee-and-consumer-data-stolen-in-cyberattack/"
+        "timestamp": "2026-12-12T06:30:00+00:00",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/12/maryland-declares-emergency-over-cyberattack-on-jobless-benefits-system"
       }
     },
     {
@@ -3220,23 +3366,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          37.6156,
-          55.7522
+          -87.6501,
+          41.85
         ]
       },
       "properties": {
-        "id": "gdelt-event:1337531972",
-        "title": "Russian nuclear plant blast killed scientists behind experimental military project, documents show — Moscow, Moskva, Russia",
+        "id": "gdelt-event:1337673137",
+        "title": "Man killed in Islamic center shooting was a volunteer at the mosque — Chicago, Illinois, United States",
         "category": "Conflict",
         "severity": "red",
         "source": "GDELT Events + GKG",
         "evidence_type": "media_report",
-        "source_count": 1,
-        "article_count": 6,
-        "timestamp": "2026-12-11T10:45:00+00:00",
-        "url": "https://cyprusnews.eu/cnn-kosmos/russian-nuclear-plant-blast-killed-scientists-behind-experimental-military-project-documents-show/",
-        "event_code": "190",
-        "mention_count": 6
+        "classification_method": "GDELT CAMEO and headline rules",
+        "source_count": 2,
+        "article_count": 20,
+        "timestamp": "2026-12-12T06:30:00+00:00",
+        "url": "https://www.nbcnews.com/news/us-news/man-killed-islamic-center-shooting-was-volunteer-was-involved-communit-rcna614172",
+        "event_code": "193",
+        "mention_count": 20
       }
     },
     {
@@ -3244,23 +3391,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          43.3235,
-          54.9358
+          77.4333,
+          18.25
         ]
       },
       "properties": {
-        "id": "gdelt-event:1337531974",
-        "title": "Two scientists killed in Russian nuclear plant explosion 'were working on experimental weapons' — Sarov, Nizhegorodskaya Oblast', Russia",
+        "id": "gdelt-event:1337673553",
+        "title": "RTI activist murder: Absconding BJP MLA faces imminent arrest — Aurad, Karnataka, India",
         "category": "Conflict",
         "severity": "red",
         "source": "GDELT Events + GKG",
         "evidence_type": "media_report",
+        "classification_method": "GDELT CAMEO and headline rules",
         "source_count": 1,
-        "article_count": 10,
-        "timestamp": "2026-12-11T10:45:00+00:00",
-        "url": "https://www.independent.co.uk/news/world/europe/sarov-nuclear-explosion-russia-weapons-b3100223.html",
+        "article_count": 4,
+        "timestamp": "2026-12-12T06:30:00+00:00",
+        "url": "https://www.siasat.com/rti-activist-murder-absconding-bjp-mla-faces-imminent-arrest-3598904/",
         "event_code": "190",
-        "mention_count": 10
+        "mention_count": 4
       }
     },
     {
@@ -3273,40 +3421,17 @@
         ]
       },
       "properties": {
-        "id": "gdelt-event:1337532348",
-        "title": "Five years into the Ukraine war, Putin's meat grinder is losing more Russian troops than ever — Kyiv, Kyyiv, Misto, Ukraine",
+        "id": "gdelt-event:1337673583",
+        "title": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes — Kyiv, Kyyiv, Misto, Ukraine",
         "category": "Conflict",
         "severity": "red",
         "source": "GDELT Events + GKG",
         "evidence_type": "media_report",
-        "source_count": 1,
-        "article_count": 4,
-        "timestamp": "2026-12-11T10:45:00+00:00",
-        "url": "https://www.independent.co.uk/news/world/europe/russia-ukraine-putin-russian-troops-war-casualties-map-donetsk-b3100091.html",
-        "event_code": "190",
-        "mention_count": 4
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.2395,
-          30.0525
-        ]
-      },
-      "properties": {
-        "id": "gdelt-event:1337532498",
-        "title": "\"Won't perform last rites until FIR registered against culprits\": Laljit Bhullar's wife alleges murder, seeks CBI probe — High Court, Al Qahirah, Egypt",
-        "category": "Conflict",
-        "severity": "red",
-        "source": "GDELT Events + GKG",
-        "evidence_type": "media_report",
+        "classification_method": "GDELT CAMEO and headline rules",
         "source_count": 1,
         "article_count": 1,
-        "timestamp": "2026-12-11T10:45:00+00:00",
-        "url": "http://www.calcuttanews.net/news/279497291/wont-perform-last-rites-until-fir-registered-against-culprits-laljit-bhullar-wife-alleges-murder-seeks-cbi-probe",
+        "timestamp": "2026-12-12T06:30:00+00:00",
+        "url": "https://bdnews24.com/world/dan-peleschuk-and",
         "event_code": "190",
         "mention_count": 1
       }
@@ -3316,21 +3441,294 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -86.7489,
-          35.7449
+          77.0,
+          20.0
         ]
       },
       "properties": {
-        "id": "gdelt-event:1337532577",
-        "title": "Mother-of-two nurse killed by child-abusing murderer in notorious for-profit prison — Tennessee, United States",
+        "id": "gdelt-event:1337673590",
+        "title": "Hadi murder probe 'stalled' as CID awaits return of two suspects from India — India",
         "category": "Conflict",
         "severity": "red",
         "source": "GDELT Events + GKG",
         "evidence_type": "media_report",
+        "classification_method": "GDELT CAMEO and headline rules",
+        "source_count": 1,
+        "article_count": 3,
+        "timestamp": "2026-12-12T06:30:00+00:00",
+        "url": "https://bdnews24.com/bangladesh/d21ntrwhbx",
+        "event_code": "190",
+        "mention_count": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.268,
+          61.385
+        ]
+      },
+      "properties": {
+        "id": "gdelt-gkg:99943eacbc7e1bc3771904d74eed193496dbb75f",
+        "title": "Alaska state government payment system taken down amid multi-state cyberattack — Alaska, United States",
+        "category": "Cyberattack",
+        "severity": "amber",
+        "source": "GDELT GKG",
+        "evidence_type": "media_report",
+        "classification_method": "GDELT headline keyword rules",
+        "source_count": 1,
+        "timestamp": "2026-12-12T06:15:00+00:00",
+        "url": "http://www.sitkasentinel.com/premium/stories/alaska-state-government-payment-system-taken-down-amid-multi-state-cyberattack,192602"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.5167,
+          10.65
+        ]
+      },
+      "properties": {
+        "id": "gdelt-event:1337672023",
+        "title": "Father of Morvant quadruple murder victim killed in police shooting — Port-Of-Spain, Port-of-Spain, Trinidad And Tobago",
+        "category": "Conflict",
+        "severity": "red",
+        "source": "GDELT Events + GKG",
+        "evidence_type": "media_report",
+        "classification_method": "GDELT CAMEO and headline rules",
+        "source_count": 1,
+        "article_count": 4,
+        "timestamp": "2026-12-12T06:15:00+00:00",
+        "url": "https://www.cnc3.co.tt/father-of-morvant-quadruple-murder-victim-killed-in-police-shooting/",
+        "event_code": "193",
+        "mention_count": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6156,
+          55.7522
+        ]
+      },
+      "properties": {
+        "id": "gdelt-event:1337672063",
+        "title": "Car bomb kills Ukrainian general, 3 others in Kyiv — Kremlin, Moskva, Russia",
+        "category": "Conflict",
+        "severity": "red",
+        "source": "GDELT Events + GKG",
+        "evidence_type": "media_report",
+        "classification_method": "GDELT CAMEO and headline rules",
+        "source_count": 1,
+        "article_count": 8,
+        "timestamp": "2026-12-12T06:15:00+00:00",
+        "url": "https://pajhwok.com/2026/12/12/car-bomb-kills-ukrainian-general-3-others-in-kyiv/",
+        "event_code": "1832",
+        "mention_count": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.461,
+          42.563
+        ]
+      },
+      "properties": {
+        "id": "gdelt-event:1337672158",
+        "title": "BREAKING: 'Armed Individual' Stops Deadly Attack at Milwaukee Muslim Center — Twin Falls, Idaho, United States",
+        "category": "Conflict",
+        "severity": "red",
+        "source": "GDELT Events + GKG",
+        "evidence_type": "media_report",
+        "classification_method": "GDELT CAMEO and headline rules",
+        "source_count": 1,
+        "article_count": 6,
+        "timestamp": "2026-12-12T06:15:00+00:00",
+        "url": "https://bearingarms.com/tomknighton/2026/12/11/armed-individual-stops-deadly-attack-at-milwaukee-muslim-center-n1234789",
+        "event_code": "193",
+        "mention_count": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.9065,
+          43.0389
+        ]
+      },
+      "properties": {
+        "id": "gdelt-event:1337672352",
+        "title": "Shooting at Islamic centre in Milwaukee leaves 1 dead, another injured — Milwaukee, Wisconsin, United States",
+        "category": "Conflict",
+        "severity": "red",
+        "source": "GDELT Events + GKG",
+        "evidence_type": "media_report",
+        "classification_method": "GDELT CAMEO and headline rules",
+        "source_count": 1,
+        "article_count": 10,
+        "timestamp": "2026-12-12T06:15:00+00:00",
+        "url": "https://pajhwok.com/2026/12/12/shooting-at-islamic-centre-in-milwaukee-leaves-1-dead-another-injured/",
+        "event_code": "190",
+        "mention_count": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.6498,
+          3.11383
+        ]
+      },
+      "properties": {
+        "id": "gdelt-event:1337672440",
+        "title": "Somalia: Intelligence sources allege UAE-linked drone attack on NISA helicopter — Baidoa, Bay, Somalia",
+        "category": "Conflict",
+        "severity": "red",
+        "source": "GDELT Events + GKG",
+        "evidence_type": "media_report",
+        "classification_method": "GDELT CAMEO and headline rules",
+        "source_count": 1,
+        "article_count": 5,
+        "timestamp": "2026-12-12T06:15:00+00:00",
+        "url": "http://sunatimes.com/articles/6663/Somalia-Intelligence-sources-allege-UAE-linked-drone-attack-on-NISA-helicopter",
+        "event_code": "195",
+        "mention_count": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0833,
+          19.2167
+        ]
+      },
+      "properties": {
+        "id": "gdelt-event:1337671229",
+        "title": "Two killed, three injured in firing in Mumbai's Dombivli — Dombivli, Maharashtra, India",
+        "category": "Conflict",
+        "severity": "red",
+        "source": "GDELT Events + GKG",
+        "evidence_type": "media_report",
+        "classification_method": "GDELT CAMEO and headline rules",
+        "source_count": 1,
+        "article_count": 6,
+        "timestamp": "2026-12-12T06:00:00+00:00",
+        "url": "https://www.newindianexpress.com/cities/mumbai/2026/Dec/12/two-killed-three-injured-in-firing-in-mumbais-dombivli",
+        "event_code": "190",
+        "mention_count": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.833,
+          -31.9333
+        ]
+      },
+      "properties": {
+        "id": "gdelt-event:1337671271",
+        "title": "Woman suffers critical injuries from horror crash following suspected domestic violence incident in Morley — Perth, Western Australia, Australia",
+        "category": "Conflict",
+        "severity": "red",
+        "source": "GDELT Events + GKG",
+        "evidence_type": "media_report",
+        "classification_method": "GDELT CAMEO and headline rules",
+        "source_count": 1,
+        "article_count": 10,
+        "timestamp": "2026-12-12T06:00:00+00:00",
+        "url": "https://www.perthnow.com.au/news/crime/police/major-emergency-response-underway-in-morley-following-early-morning-horror-crash-c-23289498",
+        "event_code": "190",
+        "mention_count": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.9384,
+          42.1497
+        ]
+      },
+      "properties": {
+        "id": "gdelt-event:1337671423",
+        "title": "Milwaukee mosque attack: What we know about the victims, suspected gunman — New York, United States",
+        "category": "Conflict",
+        "severity": "red",
+        "source": "GDELT Events + GKG",
+        "evidence_type": "media_report",
+        "classification_method": "GDELT CAMEO and headline rules",
+        "source_count": 1,
+        "article_count": 6,
+        "timestamp": "2026-12-12T06:00:00+00:00",
+        "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman",
+        "event_code": "193",
+        "mention_count": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.3333,
+          31.4167
+        ]
+      },
+      "properties": {
+        "id": "gdelt-event:1337671464",
+        "title": "Palestinian killed, several others injured in Israeli strike on Gaza — Gaza, Israel (general), Israel",
+        "category": "Conflict",
+        "severity": "red",
+        "source": "GDELT Events + GKG",
+        "evidence_type": "media_report",
+        "classification_method": "GDELT CAMEO and headline rules",
+        "source_count": 1,
+        "article_count": 8,
+        "timestamp": "2026-12-12T06:00:00+00:00",
+        "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-killed-several-others-injured-israeli-strike-gaza",
+        "event_code": "193",
+        "mention_count": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4839,
+          42.737
+        ]
+      },
+      "properties": {
+        "id": "gdelt-event:1337671518",
+        "title": "East Lansing Islamic center man responds to deadly Milwaukee shooting — East Lansing, Michigan, United States",
+        "category": "Conflict",
+        "severity": "red",
+        "source": "GDELT Events + GKG",
+        "evidence_type": "media_report",
+        "classification_method": "GDELT CAMEO and headline rules",
         "source_count": 1,
         "article_count": 2,
-        "timestamp": "2026-12-11T10:45:00+00:00",
-        "url": "https://www.the-independent.com/news/world/americas/crime/tennessee-prison-nurse-killed-by-inmate-corecivic-b3100653.html",
+        "timestamp": "2026-12-12T06:00:00+00:00",
+        "url": "https://www.wilx.com/2026/12/12/east-lansing-islamic-center-man-responds-deadly-milwaukee-shooting/",
         "event_code": "190",
         "mention_count": 2
       }
@@ -3340,20 +3738,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          140.567,
-          -34.2333
+          -89.0501,
+          45.2505
         ]
       },
       "properties": {
-        "id": "gdelt-gkg:09185e37a99ec9c332e075d54bf88d3365c5cd84",
-        "title": "David Jones suffers cyber attack, customer details exposed in latest wave of corporate breaches — Monash, South Australia, Australia",
-        "category": "Cyberattack",
+        "id": "gdelt-event:1337671606",
+        "title": "Suspect arrested in connection with Northern Wisconsin drive-by shooting — Langlade County, Wisconsin, United States",
+        "category": "Conflict",
         "severity": "red",
-        "source": "GDELT GKG",
+        "source": "GDELT Events + GKG",
         "evidence_type": "media_report",
-        "source_count": 1,
-        "timestamp": "2026-12-11T10:30:00+00:00",
-        "url": "https://www.perthnow.com.au/news/david-jones-suffers-cyber-attack-customer-details-exposed-in-latest-wave-of-corporate-breaches-c-23288180"
+        "classification_method": "GDELT CAMEO and headline rules",
+        "source_count": 2,
+        "article_count": 16,
+        "timestamp": "2026-12-12T06:00:00+00:00",
+        "url": "https://www.fox969.com/2026/12/11/suspect-arrested-in-connection-with-northern-wisconsin-drive-by-shooting/",
+        "event_code": "193",
+        "mention_count": 16
       }
     },
     {
@@ -3361,104 +3763,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.0,
-          56.0
+          -76.7902,
+          39.0724
         ]
       },
       "properties": {
-        "id": "gdelt-gkg:e54b4f305843a2ad5bca74d18f8e908955752d27",
-        "title": "Internal email reveals: Novo fired top IT executive and scrapped controversial structure following cyberattack — Denmark",
-        "category": "Cyberattack",
-        "severity": "amber",
-        "source": "GDELT GKG",
-        "evidence_type": "media_report",
-        "source_count": 1,
-        "timestamp": "2026-12-11T10:30:00+00:00",
-        "url": "https://ing.dk/artikel/internal-email-reveals-novo-fired-top-it-executive-and-scrapped-controversial-structure-following"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.0,
-          8.0
-        ]
-      },
-      "properties": {
-        "id": "gdelt-gkg:ab6f1e08c1cd3dd1f305541bf14bf8cc08c8bd1a",
-        "title": "Ghana replaces flawed visa system which researchers found vulnerable to hackers — Ghana",
-        "category": "Cyberattack",
-        "severity": "amber",
-        "source": "GDELT GKG",
-        "evidence_type": "media_report",
-        "source_count": 1,
-        "timestamp": "2026-12-11T10:15:00+00:00",
-        "url": "https://www.graphic.com.gh/international/international-news/ghana-replaces-flawed-visa-system-after-security-breach.html"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          151.217,
-          -33.8833
-        ]
-      },
-      "properties": {
-        "id": "gdelt-gkg:62d4c25f0543996db8488831022e2311943e2758",
-        "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy — Sydney, New South Wales, Australia",
-        "category": "Cyberattack",
-        "severity": "amber",
-        "source": "GDELT GKG",
-        "evidence_type": "media_report",
-        "source_count": 1,
-        "timestamp": "2026-12-11T10:15:00+00:00",
-        "url": "https://www.channelnewsasia.com/world/australia-pm-meet-ai-ceos-cyberattacks-threatens-economy-6708931"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.5089,
-          40.314
-        ]
-      },
-      "properties": {
-        "id": "gdelt-gkg:c5b587f535b3e5645c0027df63c706d5b289dacd",
-        "title": "Hackers target state unemployment website, worker data compromised — New Jersey, United States",
-        "category": "Cyberattack",
+        "id": "gdelt-event:1337671634",
+        "title": "Maryland Muslim leaders react to Milwaukee mosque shooting — Maryland, United States",
+        "category": "Conflict",
         "severity": "red",
-        "source": "GDELT GKG",
+        "source": "GDELT Events + GKG",
         "evidence_type": "media_report",
+        "classification_method": "GDELT CAMEO and headline rules",
         "source_count": 1,
-        "timestamp": "2026-12-11T10:15:00+00:00",
-        "url": "https://cedarnews.net/newstasks/1268174/hackers-target-state-unemployment-website-worker-data/"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          174.0,
-          -42.0
-        ]
-      },
-      "properties": {
-        "id": "gdelt-gkg:25ac59cb62122afc7263341e2f41a4bb9963edcc",
-        "title": "Unprecedented as NZ central bank shuts down amidst cyber attack threats — New Zealand",
-        "category": "Cyberattack",
-        "severity": "amber",
-        "source": "GDELT GKG",
-        "evidence_type": "media_report",
-        "source_count": 1,
-        "timestamp": "2026-12-11T10:15:00+00:00",
-        "url": "https://www.indianweekender.co.nz/news/reserve-bank-of-nz-takes-website-offline-over-cybersecurity-threat"
+        "article_count": 2,
+        "timestamp": "2026-12-12T06:00:00+00:00",
+        "url": "https://www.wbaltv.com/article/maryland-muslim-leaders-react-milwaukee-mosque-shooting/74682459",
+        "event_code": "193",
+        "mention_count": 2
       }
     }
   ]
